@@ -6,7 +6,7 @@ import {
   to = aws_cloudwatch_log_group.pipeline
   identity = {
     name = "/ecs/game-analytics"
-  }
+          }
 }
 
 resource "aws_cloudwatch_log_group" "pipeline" {
