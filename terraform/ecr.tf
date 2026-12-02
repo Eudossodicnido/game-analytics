@@ -41,11 +41,11 @@ resource "aws_ecr_lifecycle_policy" "pipeline" {
   "rules": [
     {
       "rulePriority": 1,
-      "description": "keep last 3 images",
+      "description": "keep last 10 images",
       "selection": {
         "tagStatus": "any",
         "countType": "imageCountMoreThan",
-        "countNumber": 3
+        "countNumber": 10
       },
       "action": {
         "type": "expire"
