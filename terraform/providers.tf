@@ -14,19 +14,11 @@ terraform {
     key          = "game-analytics/prod/terraform.tfstate"
     region       = "eu-central-1"
     use_lockfile = true
-
-    assume_role = {
-      role_arn = "arn:aws:iam::649473075374:role/game-analytics-terraform-role"
-    }
   }
 }
 
 provider "aws" {
   region = "eu-central-1"
-
-  assume_role {
-    role_arn = "arn:aws:iam::649473075374:role/game-analytics-terraform-role"
-  }
 }
 
 # Account the provider runs in. Used in hand-built ARNs and policy conditions.
